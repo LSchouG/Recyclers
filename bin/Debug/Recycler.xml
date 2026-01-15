@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ICTPRG443_AT2_Lars_Schou_Gregersen</name>
+    </assembly>
+    <members>
+        <member name="F:ICTPRG443_AT2_Lars_Schou_Gregersen.Form1.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:ICTPRG443_AT2_Lars_Schou_Gregersen.Form1.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:ICTPRG443_AT2_Lars_Schou_Gregersen.Form1.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:ICTPRG443_AT2_Lars_Schou_Gregersen.Program.Main">
+            <summary>
+            The main entry point for the application.
+            </summary>
+        </member>
+        <member name="T:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler">
+            <summary>
+            Recycler Class
+            Purpose: Provide class template for recycler data (from external csv file)
+             Auther: Lars Gregersen
+             Date: 15-05-2025
+            </summary>
+        </member>
+        <member name="P:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.Name">
+            <summary>
+            Public properties - name (with get and set methods)
+            </summary>
+        </member>
+        <member name="P:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.Address">
+            <summary>
+            Public properties - address (with get and set methods)
+            </summary>
+        </member>
+        <member name="P:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.Phone">
+            <summary>
+            Public properties - phone (with get and set methods)
+            </summary>
+        </member>
+        <member name="P:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.WebSite">
+            <summary>
+            Public properties - website (with get and set methods)
+            </summary>
+        </member>
+        <member name="P:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.Recycles">
+            <summary>
+            Public properties - recycler (with get and set methods)
+            </summary>
+        </member>
+        <member name="M:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.#ctor(System.String,System.String,System.String,System.String,System.String)">
+            <summary>
+             Constructor method
+            </summary>
+            <param name="name">name of the recycler</param>
+            <param name="address">address of the recycler</param>
+            <param name="phone">phone of the recycler</param>
+            <param name="webSite">url of the recycler</param>
+            <param name="recycles">recycle items</param>
+        </member>
+        <member name="M:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.ToString">
+            <summary>
+            ToString() override method
+            </summary>
+            <returns>returns name, phone and website</returns>
+        </member>
+        <member name="M:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.ToCSVString">
+            <summary>
+            ToCSVString() method 
+            </summary>
+            <returns>returns name, address, phone, website, recycles;</returns>
+        </member>
+        <member name="M:ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler.CompareTo(ICTPRG443_AT2_Lars_Schou_Gregersen.Recycler)">
+            <summary>
+            CompareTo() method
+            Purpose: Compares the name of the current Recycler instance with another Recycler instance. Used for sorting Recycler objects alphabetically by their Name property.
+            </summary>
+            <param name="obj">Recycler object compare with the current instance</param>
+            <returns> Returns: 0 if names are equal, -1 if the name comes before the other name, 1 if the name comes after the other name</returns>
+        </member>
+        <member name="T:ICTPRG443_AT2_Lars_Schou_Gregersen.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:ICTPRG443_AT2_Lars_Schou_Gregersen.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:ICTPRG443_AT2_Lars_Schou_Gregersen.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+    </members>
+</doc>
